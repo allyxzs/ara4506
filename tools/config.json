@@ -1,0 +1,33 @@
+{
+ "n": 4506,
+ "name": "Checkers & Classic Boards Organizer",
+ "function": "checkers & classic boards organizer with cards, collections, records and shared responsibilities",
+ "palette": "#d2a8ff",
+ "layout": "dial",
+ "port": 45060,
+ "defaults": [
+  18.0,
+  4.5,
+  2.0,
+  7.0
+ ],
+ "result": [
+  13.5,
+  1.93,
+  18.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (classic board matches)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"24\" width=\"72\" height=\"72\" rx=\"8\" fill=\"none\" stroke=\"#d2a8ff\" stroke-width=\"6\"/><rect x=\"24\" y=\"24\" width=\"36\" height=\"36\" fill=\"#d2a8ff\" opacity=\".55\"/><rect x=\"60\" y=\"60\" width=\"36\" height=\"36\" fill=\"#d2a8ff\" opacity=\".55\"/><circle cx=\"42\" cy=\"78\" r=\"10\" fill=\"#d2a8ff\"/><circle cx=\"78\" cy=\"42\" r=\"10\" fill=\"none\" stroke=\"#d2a8ff\" stroke-width=\"6\"/></svg>"
+}
